@@ -1117,6 +1117,35 @@ button:focus-visible {
   display: flex;
   flex-direction: column;
 }
+.sponsor-why {
+  max-width: 440px;
+  margin: 28px 0 0;
+  border-top: 1px solid #cfd8c8;
+}
+.sponsor-why div {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #cfd8c8;
+}
+.sponsor-why dt {
+  padding-top: 3px;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--accent);
+}
+.sponsor-why dd {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+.sponsors-intro .sponsor-every {
+  max-width: 440px;
+  margin-top: 20px;
+}
 .sponsors-intro > p:not(.section-index) {
   max-width: 440px;
   margin-top: 24px;
@@ -1148,7 +1177,7 @@ button:focus-visible {
   list-style: none;
   border-top: 1px solid #cfd8c8;
 }
-.sponsor-list li {
+.sponsor-list > li {
   display: grid;
   flex: 1 1 auto;
   grid-template-columns: 36px 170px minmax(0, 1fr);
@@ -1172,6 +1201,83 @@ button:focus-visible {
   font-size: 0.9375rem;
   line-height: 1.55;
   color: var(--muted);
+}
+
+/* Packages: one line each plus the main points; the full package is a PDF sent on request. */
+.sponsor-packages {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.sponsor-packages .sponsor-list {
+  flex: 1 1 auto;
+  border-top: 0;
+}
+/* Rows share the lead card's inset, so the columns line up under it. */
+.sponsor-packages .sponsor-list > li {
+  padding-left: 24px;
+  padding-right: 24px;
+}
+.nowrap {
+  white-space: nowrap;
+}
+.sponsors-intro .sponsor-every + .sponsor-every {
+  margin-top: 12px;
+}
+.sponsor-list > li > .sponsor-keys {
+  grid-column: 3;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--accent);
+  text-wrap: pretty;
+}
+/* The lead package stands apart from the others as a dark card. */
+.sponsor-lead {
+  display: grid;
+  grid-template-columns: 36px 170px minmax(0, 1fr);
+  gap: 4px 20px;
+  align-items: center;
+  padding: 26px 24px;
+  background: var(--forest);
+  color: var(--paper);
+}
+.sponsor-lead .sponsor-number {
+  color: var(--lime);
+}
+.sponsor-lead h3 {
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.15;
+}
+.sponsor-lead p {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--on-forest);
+}
+.sponsor-lead .sponsor-keys {
+  grid-column: 3;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--lime);
+  text-wrap: pretty;
+}
+.sponsor-every,
+.sponsor-note {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+.sponsor-every strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.sponsor-note {
+  font-size: 0.8125rem;
 }
 
 /* Footer */
@@ -1335,6 +1441,10 @@ button:focus-visible {
     grid-template-columns: 1fr;
     gap: 40px;
   }
+  .sponsor-why,
+  .sponsors-intro .sponsor-every {
+    max-width: none;
+  }
   .schedule-columns {
     grid-template-columns: 1fr;
     gap: 36px;
@@ -1461,11 +1571,22 @@ button:focus-visible {
   .facts div {
     grid-template-columns: minmax(0, 1fr);
   }
-  .sponsor-list li {
+  .sponsor-list > li,
+  .sponsor-lead {
     grid-template-columns: 32px minmax(0, 1fr);
   }
-  .sponsor-list p {
+  .sponsor-list > li > p,
+  .sponsor-list > li > .sponsor-keys,
+  .sponsor-lead p,
+  .sponsor-lead .sponsor-keys {
     grid-column: 2;
+  }
+  .sponsor-lead {
+    padding: 22px 18px;
+  }
+  .sponsor-packages .sponsor-list > li {
+    padding-left: 18px;
+    padding-right: 18px;
   }
   .site-footer {
     flex-wrap: wrap;
