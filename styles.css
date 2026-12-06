@@ -823,6 +823,111 @@ button:focus-visible {
   margin-top: 40px;
 }
 
+/* Registration for accepted papers */
+.registration {
+  margin-top: 56px;
+}
+.registration > h3 {
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+.registration-intro {
+  max-width: 780px;
+  margin-bottom: 24px;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+.registration-options .track {
+  display: flex;
+  flex-direction: column;
+}
+.registration-options .track p {
+  margin-bottom: 24px;
+  text-wrap: pretty;
+}
+.reg-fees {
+  width: 100%;
+  margin-top: auto;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+}
+.reg-fees caption {
+  caption-side: top;
+}
+.reg-fees th,
+.reg-fees td {
+  padding: 10px 0 10px 12px;
+  border-top: 1px solid var(--line);
+  text-align: right;
+  white-space: nowrap;
+}
+.reg-fees {
+  table-layout: fixed;
+}
+.reg-fees th:first-child {
+  width: 34%;
+  padding-left: 0;
+  text-align: left;
+  font-weight: 500;
+}
+.reg-fees thead th {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.reg-fees tbody td:nth-child(2) {
+  color: var(--accent);
+  font-weight: 600;
+}
+.registration .facts dd {
+  text-wrap: pretty;
+}
+.registration .facts .text-link {
+  display: inline;
+  font-size: inherit;
+  font-weight: 500;
+  text-decoration: underline;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+@media (max-width: 640px) {
+  .reg-fees {
+    font-size: 0.875rem;
+  }
+  .reg-fees th,
+  .reg-fees td {
+    padding-left: 8px;
+  }
+}
+@media (max-width: 440px) {
+  .reg-fees {
+    font-size: 0.8125rem;
+  }
+  .reg-fees th,
+  .reg-fees td {
+    padding-left: 6px;
+  }
+  .reg-fees thead th {
+    white-space: normal;
+    font-size: 0.6875rem;
+    letter-spacing: 0.04em;
+    vertical-align: bottom;
+  }
+  .reg-fees tbody th {
+    white-space: normal;
+  }
+}
+
 /* FAQ at the end of the call for papers */
 .faq {
   margin-top: 56px;
