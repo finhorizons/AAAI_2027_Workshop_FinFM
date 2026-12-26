@@ -1,0 +1,45 @@
+.our-sponsors {
+  background: var(--forest);
+  color: #fff;
+  padding: 88px 0 96px;
+}
+.our-sponsors h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(52px, 8vw, 96px);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+.our-sponsors h1 em {
+  color: var(--lime);
+}
+.our-sponsors-soon {
+  margin: 56px 0 0;
+  padding-top: 32px;
+  border-top: 1px solid var(--forest-line);
+  font-size: clamp(24px, 3vw, 32px);
+  line-height: 1.3;
+}
+.become-sponsor {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+.become-sponsor h2 {
+  margin: 0;
+}
+@media (max-width: 800px) {
+  .our-sponsors {
+    padding: 56px 0 72px;
+  }
+  .become-sponsor {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 56px;
+    padding-bottom: 56px;
+  }
+}
